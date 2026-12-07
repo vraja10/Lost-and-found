@@ -1,0 +1,10 @@
+streamlit>=1.50
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+pillow>=10.0
+# --- optional: deep-learning image matching (ResNet-18 CNN). Without it the app
+# --- automatically uses classical computer-vision features.
+# torch>=2.0
+# torchvision>=0.15
